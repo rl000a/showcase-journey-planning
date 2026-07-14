@@ -31,7 +31,7 @@ Worse: accidental Jira writes during draft exploration erode trust.
 
 Jira is the system of record **only after explicit user commitment**.
 
-## What we built
+## What I build
 
 | Module | Purpose |
 |--------|---------|
